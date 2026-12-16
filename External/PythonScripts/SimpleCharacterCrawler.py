@@ -375,7 +375,7 @@ def process_one_character(cid):
 if __name__ == '__main__':
     print()
     print()
-    for cid in range(10000136, 10000138):
+    for cid in range(10000147, 10000150):
         if cid == 10000117:
             continue
             pass

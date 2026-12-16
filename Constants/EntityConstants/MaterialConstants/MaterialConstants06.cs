@@ -543,4 +543,15 @@ public class MaterialConstants06
         MaterialType = Enumeration.MaterialType.CharacterLevelUp2,
         ImagePath = "/Resources/Images/Materials/UI_ItemIcon_113093.png"
     };
+
+    public static readonly MaterialModel _3060050 = new()
+    {
+        Rid = 3060050,
+        Vid = 113097,
+        Name = "破损的燧石",
+        GoodKey = "DamagedFlint",
+        Star = 4,
+        MaterialType = Enumeration.MaterialType.CharacterLevelUp2,
+        ImagePath = "/Resources/Images/Materials/UI_ItemIcon_113097.png"
+    };
 }

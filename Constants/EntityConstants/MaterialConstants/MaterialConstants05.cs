@@ -477,4 +477,37 @@ public class MaterialConstants05
         MaterialType = Enumeration.MaterialType.CharacterLevelUp1,
         ImagePath = "/Resources/Images/Materials/UI_ItemIcon_113089.png"
     };
+
+    public static readonly MaterialModel _3050044 = new()
+    {
+        Rid = 3050044,
+        Vid = 113094,
+        Name = "光溢幻象的甲胄",
+        GoodKey = "EffulgentIllusionsArmor",
+        Star = 5,
+        MaterialType = Enumeration.MaterialType.CharacterLevelUp1,
+        ImagePath = "/Resources/Images/Materials/UI_ItemIcon_113094.png"
+    };
+
+    public static readonly MaterialModel _3050045 = new()
+    {
+        Rid = 3050045,
+        Vid = 113095,
+        Name = "光溢幻象的冠冕",
+        GoodKey = "EffulgentIllusionsCrown",
+        Star = 5,
+        MaterialType = Enumeration.MaterialType.CharacterLevelUp1,
+        ImagePath = "/Resources/Images/Materials/UI_ItemIcon_113095.png"
+    };
+
+    public static readonly MaterialModel _3050046 = new()
+    {
+        Rid = 3050046,
+        Vid = 113096,
+        Name = "光溢幻象的根源",
+        GoodKey = "EffulgentIllusionsEssence",
+        Star = 5,
+        MaterialType = Enumeration.MaterialType.CharacterLevelUp1,
+        ImagePath = "/Resources/Images/Materials/UI_ItemIcon_113096.png"
+    };
 }

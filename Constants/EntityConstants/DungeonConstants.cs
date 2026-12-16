@@ -1364,6 +1364,20 @@ public static class DungeonConstants
         ])
     };
 
+    public static readonly DungeonModel _4050049 = new()
+    {
+        Rid = 4050049,
+        Name = "嵌合海盘兽",
+        ImagePath = "/Resources/Images/DungeonAndMonster/UI_MonsterIcon_Chimera_Starlutra.png",
+        Cost = 40,
+        DungeonType = Enumeration.DungeonType.Boss,
+        DropMaterialList = MaterialPairModelTools.GetMaterialPairList([
+            MaterialPairModelTools.GetMaterialPairList(MaterialConstants06._3060050, 3.003),
+            MaterialPairModelTools.GetMaterialPairList(MaterialConstants07.G3070701, FigureConstants.MaterialCharacterAscensionRate[2]),
+            MaterialPairModelTools.GetMaterialPairList(MaterialConstants07.G3070201, FigureConstants.MaterialCharacterAscensionRate[2]),
+        ])
+    };
+
     // 406 - 圣遗物
     public static readonly DungeonModel _4060001 = new()
     {
@@ -1648,6 +1662,19 @@ public static class DungeonConstants
         DropMaterialList = MaterialPairModelTools.GetMaterialPairList([
             MaterialPairModelTools.GetMaterialPairList(ArtifactConstants._562),
             MaterialPairModelTools.GetMaterialPairList(ArtifactConstants._563),
+        ])
+    };
+
+    public static readonly DungeonModel _4060023 = new()
+    {
+        Rid = 4060023,
+        Name = "影蚀的遗伤",
+        ImagePath = "/Resources/Images/DungeonAndMonster/UI_DungeonPic_ZDCircle_02.png",
+        Cost = 20,
+        DungeonType = Enumeration.DungeonType.Artifact,
+        DropMaterialList = MaterialPairModelTools.GetMaterialPairList([
+            MaterialPairModelTools.GetMaterialPairList(ArtifactConstants._564),
+            MaterialPairModelTools.GetMaterialPairList(ArtifactConstants._565),
         ])
     };
 
@@ -2408,6 +2435,21 @@ public static class DungeonConstants
             MaterialPairModelTools.GetMaterialPairList(MaterialConstants07.G3070701, FigureConstants.MaterialCharacterLevelUp1Rate[3]),
             MaterialPairModelTools.GetMaterialPairList(MaterialConstants07.G3070201, FigureConstants.MaterialCharacterLevelUp1Rate[3]),
             MaterialPairModelTools.GetMaterialPairList(MaterialConstants07.G3070501, FigureConstants.MaterialCharacterLevelUp1Rate[3]),
+        ])
+    };
+
+    public static readonly DungeonModel _4090015 = new()
+    {
+        Rid = 4090015,
+        Name = "独生者的移涌",
+        ImagePath = "/Resources/Images/DungeonAndMonster/UI_MonsterIcon_Metatron.png",
+        Cost = 60,
+        DungeonType = Enumeration.DungeonType.Trounce,
+        DropMaterialList = MaterialPairModelTools.GetMaterialPairList([
+            MaterialPairModelTools.GetMaterialPairList(MaterialConstants05._3050044, 0.8),
+            MaterialPairModelTools.GetMaterialPairList(MaterialConstants05._3050045, 0.8),
+            MaterialPairModelTools.GetMaterialPairList(MaterialConstants05._3050046, 0.8),
+            MaterialPairModelTools.GetMaterialPairList(MaterialConstants07.G3070701, FigureConstants.MaterialCharacterLevelUp1Rate[1]),
         ])
     };
 }

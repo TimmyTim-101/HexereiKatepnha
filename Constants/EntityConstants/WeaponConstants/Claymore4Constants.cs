@@ -1734,4 +1734,68 @@ public class Claymore4Constants
         },
         LevelUpMaterials = WeaponLevelUpConstants.GetWeapon4LevelUpMaterial(MaterialConstants04.G3040055, MaterialConstants03.G3030097, MaterialConstants09.G3090085),
     };
+
+    public static readonly WeaponModel _2020428 = new()
+    {
+        Rid = 2020428,
+        Vid = 12438,
+        Name = "炎烈狮牙",
+        GoodKey = "BlazingLionfang",
+        Star = 4,
+        ImagePath = "/Resources/Images/Weapon/UI_EquipIcon_Claymore_NatlanEventVennessa.png",
+        AwakenImagePath = "/Resources/Images/Weapon/UI_EquipIcon_Claymore_NatlanEventVennessa_Awaken.png",
+        WeaponType = Enumeration.WeaponType.Claymore,
+        SubAffix = Enumeration.Affix.EnergyRecharge,
+        Progression =
+        {
+            { 1, "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升20%；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力280%的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。" },
+            { 2, "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升25%；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力350%的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。" },
+            { 3, "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升30%；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力420%的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。" },
+            { 4, "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升35%；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力490%的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。" },
+            { 5, "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升40%；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力560%的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。" },
+        },
+        MainAffixNumberDictionary = new Dictionary<Enumeration.Level, double>()
+        {
+            { Enumeration.Level.L1, 42 }, { Enumeration.Level.L2, 46 }, { Enumeration.Level.L3, 49 }, { Enumeration.Level.L4, 53 }, { Enumeration.Level.L5, 56 },
+            { Enumeration.Level.L6, 60 }, { Enumeration.Level.L7, 63 }, { Enumeration.Level.L8, 67 }, { Enumeration.Level.L9, 70 }, { Enumeration.Level.L10, 74 },
+            { Enumeration.Level.L11, 77 }, { Enumeration.Level.L12, 81 }, { Enumeration.Level.L13, 84 }, { Enumeration.Level.L14, 88 }, { Enumeration.Level.L15, 91 },
+            { Enumeration.Level.L16, 95 }, { Enumeration.Level.L17, 98 }, { Enumeration.Level.L18, 102 }, { Enumeration.Level.L19, 105 }, { Enumeration.Level.L20, 109 }, { Enumeration.Level.L20P, 135 },
+            { Enumeration.Level.L21, 138 }, { Enumeration.Level.L22, 142 }, { Enumeration.Level.L23, 145 }, { Enumeration.Level.L24, 149 }, { Enumeration.Level.L25, 152 },
+            { Enumeration.Level.L26, 156 }, { Enumeration.Level.L27, 159 }, { Enumeration.Level.L28, 163 }, { Enumeration.Level.L29, 166 }, { Enumeration.Level.L30, 170 },
+            { Enumeration.Level.L31, 173 }, { Enumeration.Level.L32, 177 }, { Enumeration.Level.L33, 180 }, { Enumeration.Level.L34, 184 }, { Enumeration.Level.L35, 187 },
+            { Enumeration.Level.L36, 191 }, { Enumeration.Level.L37, 194 }, { Enumeration.Level.L38, 198 }, { Enumeration.Level.L39, 201 }, { Enumeration.Level.L40, 205 }, { Enumeration.Level.L40P, 231 },
+            { Enumeration.Level.L41, 234 }, { Enumeration.Level.L42, 238 }, { Enumeration.Level.L43, 241 }, { Enumeration.Level.L44, 245 }, { Enumeration.Level.L45, 248 },
+            { Enumeration.Level.L46, 252 }, { Enumeration.Level.L47, 255 }, { Enumeration.Level.L48, 259 }, { Enumeration.Level.L49, 262 }, { Enumeration.Level.L50, 266 }, { Enumeration.Level.L50P, 292 },
+            { Enumeration.Level.L51, 295 }, { Enumeration.Level.L52, 299 }, { Enumeration.Level.L53, 302 }, { Enumeration.Level.L54, 306 }, { Enumeration.Level.L55, 309 },
+            { Enumeration.Level.L56, 313 }, { Enumeration.Level.L57, 316 }, { Enumeration.Level.L58, 320 }, { Enumeration.Level.L59, 323 }, { Enumeration.Level.L60, 327 }, { Enumeration.Level.L60P, 353 },
+            { Enumeration.Level.L61, 356 }, { Enumeration.Level.L62, 360 }, { Enumeration.Level.L63, 363 }, { Enumeration.Level.L64, 367 }, { Enumeration.Level.L65, 370 },
+            { Enumeration.Level.L66, 374 }, { Enumeration.Level.L67, 377 }, { Enumeration.Level.L68, 381 }, { Enumeration.Level.L69, 384 }, { Enumeration.Level.L70, 388 }, { Enumeration.Level.L70P, 414 },
+            { Enumeration.Level.L71, 417 }, { Enumeration.Level.L72, 421 }, { Enumeration.Level.L73, 424 }, { Enumeration.Level.L74, 428 }, { Enumeration.Level.L75, 431 },
+            { Enumeration.Level.L76, 435 }, { Enumeration.Level.L77, 438 }, { Enumeration.Level.L78, 442 }, { Enumeration.Level.L79, 445 }, { Enumeration.Level.L80, 449 }, { Enumeration.Level.L80P, 475 },
+            { Enumeration.Level.L81, 478 }, { Enumeration.Level.L82, 482 }, { Enumeration.Level.L83, 485 }, { Enumeration.Level.L84, 489 }, { Enumeration.Level.L85, 492 },
+            { Enumeration.Level.L86, 496 }, { Enumeration.Level.L87, 499 }, { Enumeration.Level.L88, 503 }, { Enumeration.Level.L89, 506 }, { Enumeration.Level.L90, 510 },
+        },
+        SubAffixNumberDictionary = new Dictionary<Enumeration.Level, double>()
+        {
+            { Enumeration.Level.L1, 10.0 }, { Enumeration.Level.L2, 10.0 }, { Enumeration.Level.L3, 10.0 }, { Enumeration.Level.L4, 10.0 }, { Enumeration.Level.L5, 11.6 },
+            { Enumeration.Level.L6, 11.6 }, { Enumeration.Level.L7, 11.6 }, { Enumeration.Level.L8, 11.6 }, { Enumeration.Level.L9, 11.6 }, { Enumeration.Level.L10, 13.6 },
+            { Enumeration.Level.L11, 13.6 }, { Enumeration.Level.L12, 13.6 }, { Enumeration.Level.L13, 13.6 }, { Enumeration.Level.L14, 13.6 }, { Enumeration.Level.L15, 15.7 },
+            { Enumeration.Level.L16, 15.7 }, { Enumeration.Level.L17, 15.7 }, { Enumeration.Level.L18, 15.7 }, { Enumeration.Level.L19, 15.7 }, { Enumeration.Level.L20, 17.7 }, { Enumeration.Level.L20P, 17.7 },
+            { Enumeration.Level.L21, 17.7 }, { Enumeration.Level.L22, 17.7 }, { Enumeration.Level.L23, 17.7 }, { Enumeration.Level.L24, 17.7 }, { Enumeration.Level.L25, 19.7 },
+            { Enumeration.Level.L26, 19.7 }, { Enumeration.Level.L27, 19.7 }, { Enumeration.Level.L28, 19.7 }, { Enumeration.Level.L29, 19.7 }, { Enumeration.Level.L30, 21.7 },
+            { Enumeration.Level.L31, 21.7 }, { Enumeration.Level.L32, 21.7 }, { Enumeration.Level.L33, 21.7 }, { Enumeration.Level.L34, 21.7 }, { Enumeration.Level.L35, 23.7 },
+            { Enumeration.Level.L36, 23.7 }, { Enumeration.Level.L37, 23.7 }, { Enumeration.Level.L38, 23.7 }, { Enumeration.Level.L39, 23.7 }, { Enumeration.Level.L40, 25.8 }, { Enumeration.Level.L40P, 25.8 },
+            { Enumeration.Level.L41, 25.8 }, { Enumeration.Level.L42, 25.8 }, { Enumeration.Level.L43, 25.8 }, { Enumeration.Level.L44, 25.8 }, { Enumeration.Level.L45, 27.8 },
+            { Enumeration.Level.L46, 27.8 }, { Enumeration.Level.L47, 27.8 }, { Enumeration.Level.L48, 27.8 }, { Enumeration.Level.L49, 27.8 }, { Enumeration.Level.L50, 29.8 }, { Enumeration.Level.L50P, 29.8 },
+            { Enumeration.Level.L51, 29.8 }, { Enumeration.Level.L52, 29.8 }, { Enumeration.Level.L53, 29.8 }, { Enumeration.Level.L54, 29.8 }, { Enumeration.Level.L55, 31.8 },
+            { Enumeration.Level.L56, 31.8 }, { Enumeration.Level.L57, 31.8 }, { Enumeration.Level.L58, 31.8 }, { Enumeration.Level.L59, 31.8 }, { Enumeration.Level.L60, 33.8 }, { Enumeration.Level.L60P, 33.8 },
+            { Enumeration.Level.L61, 33.8 }, { Enumeration.Level.L62, 33.8 }, { Enumeration.Level.L63, 33.8 }, { Enumeration.Level.L64, 33.8 }, { Enumeration.Level.L65, 35.9 },
+            { Enumeration.Level.L66, 35.9 }, { Enumeration.Level.L67, 35.9 }, { Enumeration.Level.L68, 35.9 }, { Enumeration.Level.L69, 35.9 }, { Enumeration.Level.L70, 37.9 }, { Enumeration.Level.L70P, 37.9 },
+            { Enumeration.Level.L71, 37.9 }, { Enumeration.Level.L72, 37.9 }, { Enumeration.Level.L73, 37.9 }, { Enumeration.Level.L74, 37.9 }, { Enumeration.Level.L75, 39.9 },
+            { Enumeration.Level.L76, 39.9 }, { Enumeration.Level.L77, 39.9 }, { Enumeration.Level.L78, 39.9 }, { Enumeration.Level.L79, 39.9 }, { Enumeration.Level.L80, 41.9 }, { Enumeration.Level.L80P, 41.9 },
+            { Enumeration.Level.L81, 41.9 }, { Enumeration.Level.L82, 41.9 }, { Enumeration.Level.L83, 41.9 }, { Enumeration.Level.L84, 41.9 }, { Enumeration.Level.L85, 43.9 },
+            { Enumeration.Level.L86, 43.9 }, { Enumeration.Level.L87, 43.9 }, { Enumeration.Level.L88, 43.9 }, { Enumeration.Level.L89, 43.9 }, { Enumeration.Level.L90, 45.9 },
+        },
+        LevelUpMaterials = WeaponLevelUpConstants.GetWeapon4LevelUpMaterial(MaterialConstants04.G3040055, MaterialConstants03.G3030100, MaterialConstants09.G3090061),
+    };
 }

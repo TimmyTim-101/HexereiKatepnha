@@ -10,7 +10,7 @@ public static class AllEntities
     // 1 - 角色
     public static readonly List<CharacterModel> AllCharacter =
     [
-        CharacterConstantsPage13._1010121, CharacterConstantsPage13._1010122, 
+        CharacterConstantsPage13._1010124, CharacterConstantsPage13._1010123, CharacterConstantsPage13._1010121, CharacterConstantsPage13._1010122, 
         CharacterConstantsPage12._1010120, CharacterConstantsPage12._1010119, CharacterConstantsPage12._1010118, CharacterConstantsPage12._1010117, CharacterConstantsPage12._1010116,
         CharacterConstantsPage12._1010115, CharacterConstantsPage12._1010114, CharacterConstantsPage12._1010113, CharacterConstantsPage12._1010112, CharacterConstantsPage12._1010111,
         CharacterConstantsPage11._1010110, CharacterConstantsPage11._1010109, CharacterConstantsPage11._1010108, CharacterConstantsPage11._1010107, CharacterConstantsPage11._1010106,
@@ -58,9 +58,9 @@ public static class AllEntities
         Claymore4Constants._2020401, Claymore4Constants._2020402, Claymore4Constants._2020403, Claymore4Constants._2020404, Claymore4Constants._2020405, Claymore4Constants._2020406, Claymore4Constants._2020407, Claymore4Constants._2020408,
         Claymore4Constants._2020409, Claymore4Constants._2020410, Claymore4Constants._2020411, Claymore4Constants._2020412, Claymore4Constants._2020413, Claymore4Constants._2020414, Claymore4Constants._2020415, Claymore4Constants._2020416,
         Claymore4Constants._2020417, Claymore4Constants._2020418, Claymore4Constants._2020419, Claymore4Constants._2020420, Claymore4Constants._2020421, Claymore4Constants._2020422, Claymore4Constants._2020423, Claymore4Constants._2020424,
-        Claymore4Constants._2020425, Claymore4Constants._2020426, Claymore4Constants._2020427,
+        Claymore4Constants._2020425, Claymore4Constants._2020426, Claymore4Constants._2020427, Claymore4Constants._2020428, 
         Claymore5Constants._2020501, Claymore5Constants._2020502, Claymore5Constants._2020503, Claymore5Constants._2020504, Claymore5Constants._2020505, Claymore5Constants._2020506, Claymore5Constants._2020507, Claymore5Constants._2020508,
-        Claymore5Constants._2020509, Claymore5Constants._2020510, Claymore5Constants._2020511,
+        Claymore5Constants._2020509, Claymore5Constants._2020510, Claymore5Constants._2020511, Claymore5Constants._2020512, 
         // 203 - 长柄武器
         Pole123Constants._2030101,
         Pole123Constants._2030201,
@@ -91,7 +91,7 @@ public static class AllEntities
         Bow4Constants._2050417, Bow4Constants._2050418, Bow4Constants._2050419, Bow4Constants._2050420, Bow4Constants._2050421, Bow4Constants._2050422, Bow4Constants._2050423, Bow4Constants._2050424,
         Bow4Constants._2050425, Bow4Constants._2050426, Bow4Constants._2050427, Bow4Constants._2050428, Bow4Constants._2050429, Bow4Constants._2050430, Bow4Constants._2050431,
         Bow5Constants._2050501, Bow5Constants._2050502, Bow5Constants._2050503, Bow5Constants._2050504, Bow5Constants._2050505, Bow5Constants._2050506, Bow5Constants._2050507, Bow5Constants._2050508,
-        Bow5Constants._2050509, Bow5Constants._2050510, Bow5Constants._2050511, Bow5Constants._2050512,
+        Bow5Constants._2050509, Bow5Constants._2050510, Bow5Constants._2050511, Bow5Constants._2050512, Bow5Constants._2050513, 
     ];
 
     // 3 - 材料
@@ -140,7 +140,7 @@ public static class AllEntities
         MaterialConstants05._3050017, MaterialConstants05._3050018, MaterialConstants05._3050019, MaterialConstants05._3050020, MaterialConstants05._3050021, MaterialConstants05._3050022, MaterialConstants05._3050023, MaterialConstants05._3050024,
         MaterialConstants05._3050025, MaterialConstants05._3050026, MaterialConstants05._3050027, MaterialConstants05._3050028, MaterialConstants05._3050029, MaterialConstants05._3050030, MaterialConstants05._3050031, MaterialConstants05._3050032,
         MaterialConstants05._3050033, MaterialConstants05._3050034, MaterialConstants05._3050035, MaterialConstants05._3050036, MaterialConstants05._3050037, MaterialConstants05._3050038, MaterialConstants05._3050039, MaterialConstants05._3050040,
-        MaterialConstants05._3050041, MaterialConstants05._3050042, MaterialConstants05._3050043,
+        MaterialConstants05._3050041, MaterialConstants05._3050042, MaterialConstants05._3050043, MaterialConstants05._3050044, MaterialConstants05._3050045, MaterialConstants05._3050046, 
     ];
 
     // 306 - 角色培养素材_40体力BOSS
@@ -152,7 +152,7 @@ public static class AllEntities
         MaterialConstants06._3060025, MaterialConstants06._3060026, MaterialConstants06._3060027, MaterialConstants06._3060028, MaterialConstants06._3060029, MaterialConstants06._3060030, MaterialConstants06._3060031, MaterialConstants06._3060032,
         MaterialConstants06._3060033, MaterialConstants06._3060034, MaterialConstants06._3060035, MaterialConstants06._3060036, MaterialConstants06._3060037, MaterialConstants06._3060038, MaterialConstants06._3060039, MaterialConstants06._3060040,
         MaterialConstants06._3060041, MaterialConstants06._3060042, MaterialConstants06._3060043, MaterialConstants06._3060044, MaterialConstants06._3060045, MaterialConstants06._3060046, MaterialConstants06._3060047, MaterialConstants06._3060048,
-        MaterialConstants06._3060049,
+        MaterialConstants06._3060049, MaterialConstants06._3060050, 
     ];
 
     // 307 - 角色突破素材_钻儿块儿片儿粒儿
@@ -267,6 +267,7 @@ public static class AllEntities
         DungeonConstants._4050025, DungeonConstants._4050026, DungeonConstants._4050027, DungeonConstants._4050028, DungeonConstants._4050029, DungeonConstants._4050030, DungeonConstants._4050031, DungeonConstants._4050032,
         DungeonConstants._4050033, DungeonConstants._4050034, DungeonConstants._4050035, DungeonConstants._4050036, DungeonConstants._4050037, DungeonConstants._4050038, DungeonConstants._4050039, DungeonConstants._4050040,
         DungeonConstants._4050041, DungeonConstants._4050042, DungeonConstants._4050043, DungeonConstants._4050044, DungeonConstants._4050045, DungeonConstants._4050046, DungeonConstants._4050047, DungeonConstants._4050048, 
+        DungeonConstants._4050049, 
     ];
 
     // 406 - 圣遗物
@@ -274,7 +275,7 @@ public static class AllEntities
     [
         DungeonConstants._4060001, DungeonConstants._4060002, DungeonConstants._4060005, DungeonConstants._4060006, DungeonConstants._4060007, DungeonConstants._4060003, DungeonConstants._4060004, DungeonConstants._4060009,
         DungeonConstants._4060010, DungeonConstants._4060008, DungeonConstants._4060011, DungeonConstants._4060012, DungeonConstants._4060013, DungeonConstants._4060014, DungeonConstants._4060015, DungeonConstants._4060016,
-        DungeonConstants._4060017, DungeonConstants._4060018, DungeonConstants._4060019, DungeonConstants._4060020, DungeonConstants._4060021, DungeonConstants._4060022,
+        DungeonConstants._4060017, DungeonConstants._4060018, DungeonConstants._4060019, DungeonConstants._4060020, DungeonConstants._4060021, DungeonConstants._4060022, DungeonConstants._4060023, 
     ];
 
     // 407 - 武器
@@ -297,7 +298,7 @@ public static class AllEntities
     public static readonly List<DungeonModel> AllDungeonTrounce =
     [
         DungeonConstants._4090001, DungeonConstants._4090002, DungeonConstants._4090003, DungeonConstants._4090004, DungeonConstants._4090005, DungeonConstants._4090006, DungeonConstants._4090007, DungeonConstants._4090008,
-        DungeonConstants._4090009, DungeonConstants._4090010, DungeonConstants._4090011, DungeonConstants._4090012, DungeonConstants._4090013, DungeonConstants._4090014,
+        DungeonConstants._4090009, DungeonConstants._4090010, DungeonConstants._4090011, DungeonConstants._4090012, DungeonConstants._4090013, DungeonConstants._4090014, DungeonConstants._4090015, 
     ];
 
     public static readonly List<List<DungeonModel>> AllDungeonLists =
@@ -315,7 +316,8 @@ public static class AllEntities
         ArtifactConstants._533, ArtifactConstants._534, ArtifactConstants._535, ArtifactConstants._536, ArtifactConstants._537, ArtifactConstants._538, ArtifactConstants._539, ArtifactConstants._540,
         ArtifactConstants._541, ArtifactConstants._542, ArtifactConstants._543, ArtifactConstants._544, ArtifactConstants._545, ArtifactConstants._546, ArtifactConstants._547, ArtifactConstants._548,
         ArtifactConstants._549, ArtifactConstants._550, ArtifactConstants._551, ArtifactConstants._552, ArtifactConstants._553, ArtifactConstants._554, ArtifactConstants._555, ArtifactConstants._556,
-        ArtifactConstants._557, ArtifactConstants._558, ArtifactConstants._559, ArtifactConstants._560, ArtifactConstants._561, ArtifactConstants._562, ArtifactConstants._563,
+        ArtifactConstants._557, ArtifactConstants._558, ArtifactConstants._559, ArtifactConstants._560, ArtifactConstants._561, ArtifactConstants._562, ArtifactConstants._563, ArtifactConstants._564, 
+        ArtifactConstants._565, 
     ];
 
     // 所有group

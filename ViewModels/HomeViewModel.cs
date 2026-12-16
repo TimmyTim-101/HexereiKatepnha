@@ -336,6 +336,7 @@ namespace HexereiKatepnha.ViewModels
 
         public List<BaseUpdateInfoModel> InfoList { get; set; } =
         [
+            new RegularUpdateInfoModel("26-12-16：适配7.3版本数据并修复若干bug。"),
             new RegularUpdateInfoModel("26-11-05：适配7.2版本数据并修复若干bug。"),
             new RegularUpdateInfoModel("26-09-28：适配7.1版本数据并修复若干bug。"),
             new RegularUpdateInfoModel("26-08-16：适配7.0版本数据并修复若干bug。"),

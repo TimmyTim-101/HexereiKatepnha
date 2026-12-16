@@ -1558,4 +1558,54 @@ public static class ArtifactConstants
             { 4, "装备者触发星烁反应或造成星烁反应伤害后的12秒内，攻击力提升12%，队伍中附近的所有角色造成的星烁反应伤害提升50%。装备者处于后台时也能触发上述效果。同名圣遗物套装产生的伤害加成效果无法叠加。" }
         }
     };
+
+    public static readonly ArtifactSetModel _564 = new()
+    {
+        Rid = 564,
+        Vid = 15049,
+        Name = "肇史之遗",
+        RarityList = [4, 5],
+        PositionNameDict = new Dictionary<int, string>
+        {
+            { 5, "公义之冕" }, { 2, "承命之翎" }, { 1, "恩典之华" }, { 3, "含信之晷" }, { 4, "坚贞之盏" },
+        },
+        PositionImagePathDict = new Dictionary<int, string>
+        {
+            { 1, "/Resources/Images/Artifacts/UI_RelicIcon_15049_4.png" },
+            { 2, "/Resources/Images/Artifacts/UI_RelicIcon_15049_2.png" },
+            { 3, "/Resources/Images/Artifacts/UI_RelicIcon_15049_5.png" },
+            { 4, "/Resources/Images/Artifacts/UI_RelicIcon_15049_1.png" },
+            { 5, "/Resources/Images/Artifacts/UI_RelicIcon_15049_3.png" },
+        },
+        EffectDict = new Dictionary<int, string>
+        {
+            { 2, "攻击力提高18%。" },
+            { 4, "装备者施放元素战技、元素爆发或进行普通攻击时，将获得一枚「星火」，至多持有两枚。持有「星火」时，装备者获得「不灭明光」：造成的冰元素伤害的暴击率提升20%，若该伤害为星烁反应伤害，则暴击率额外提升20%。装备者处于场上时，每3秒将会移除一枚「星火」；「星火」全部熄灭后，将移除「不灭明光」。" }
+        }
+    };
+
+    public static readonly ArtifactSetModel _565 = new()
+    {
+        Rid = 565,
+        Vid = 15050,
+        Name = "遥天奉翠华引",
+        RarityList = [4, 5],
+        PositionNameDict = new Dictionary<int, string>
+        {
+            { 5, "晴云选冠" }, { 2, "清溪拾羽" }, { 1, "尘露一捻" }, { 3, "玉漏眠迟" }, { 4, "韶景倾杯" },
+        },
+        PositionImagePathDict = new Dictionary<int, string>
+        {
+            { 1, "/Resources/Images/Artifacts/UI_RelicIcon_15050_4.png" },
+            { 2, "/Resources/Images/Artifacts/UI_RelicIcon_15050_2.png" },
+            { 3, "/Resources/Images/Artifacts/UI_RelicIcon_15050_5.png" },
+            { 4, "/Resources/Images/Artifacts/UI_RelicIcon_15050_1.png" },
+            { 5, "/Resources/Images/Artifacts/UI_RelicIcon_15050_3.png" },
+        },
+        EffectDict = new Dictionary<int, string>
+        {
+            { 2, "元素充能效率提高20%。" },
+            { 4, "装备者的元素战技与元素爆发造成的伤害提升25%。\n霄灯再度升起时，或许还会得到全新的加护…" }
+        }
+    };
 }
